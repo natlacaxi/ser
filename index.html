@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0c0c12">
+<meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -11,11 +11,13 @@
 <meta name="robots" content="noindex,nofollow">
 <title>TalcoSeries</title>
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon-192.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div id="intro"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ig" x1="0" y1="13" x2="0" y2="51" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ff0a0a"/><stop offset=".55" stop-color="#e00000"/><stop offset="1" stop-color="#8a0000"/></linearGradient></defs><path fill="url(#ig)" d="M16 13h32v8.8H37.4V51H26.6V21.8H16z"/></svg></div>
+<script>(function(){var d=document,b=d.body,i=d.getElementById('intro'),s=0;try{s=sessionStorage.getItem('tsi')}catch(e){}if(s||matchMedia('(prefers-reduced-motion:reduce)').matches){i.remove();return}b.classList.add('intro');try{sessionStorage.setItem('tsi','1')}catch(e){}setTimeout(function(){i.classList.add('out');b.classList.remove('intro');setTimeout(function(){i.remove()},700)},1900)})();</script>
 <div id="app"></div>
 <div id="toast" class="toast" role="status"></div>
 <script type="module" src="app.js"></script>

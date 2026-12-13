@@ -77,7 +77,7 @@ async function attempt(email,a,b){
 }
 function authView(){
   const box=h('div',{class:'card auth'}),notice=S.notice;S.notice='';
-  const logo=h('div',{class:'logo'},h('b',{},'▶'),h('h1',{},'TalcoSeries'));
+  const logo=h('div',{class:'logo'},h('b',{},'T'),h('h1',{},'TalcoSeries'));
   let email='',a='';
   const link=(t,f)=>h('a',{href:'#',onclick:e=>{e.preventDefault();f()}},t);
   const start=(msg=notice)=>{
@@ -126,7 +126,7 @@ function authView(){
 /* ---------- mise en page & routeur ---------- */
 const shell=(main,tab)=>{
   const nav=[['#/','Accueil','⌂'],...(S.admin?[['#/admin','Admin','⚙']]:[])];
-  return[h('header',{class:'top'},h('a',{class:'brand',href:'#/'},h('b',{},'▶'),'TalcoSeries'),h('nav',{},nav.map(([l,t])=>h('a',{href:l,class:tab===l?'on':''},t)),h('button',{class:'lnk',onclick:out},'Quitter'))),h('main',{},main),h('nav',{class:'tabs'},nav.map(([l,t,i])=>h('a',{href:l,class:tab===l?'on':''},h('span',{},i),t)),h('button',{onclick:out},h('span',{},'⎋'),'Quitter'))];
+  return[h('header',{class:'top'},h('a',{class:'brand',href:'#/'},h('b',{},'T'),'TalcoSeries'),h('nav',{},nav.map(([l,t])=>h('a',{href:l,class:tab===l?'on':''},t)),h('button',{class:'lnk',onclick:out},'Quitter'))),h('main',{},main),h('nav',{class:'tabs'},nav.map(([l,t,i])=>h('a',{href:l,class:tab===l?'on':''},h('span',{},i),t)),h('button',{onclick:out},h('span',{},'⎋'),'Quitter'))];
 };
 async function route(){
   S.cleanup?.();S.cleanup=null;

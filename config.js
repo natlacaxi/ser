@@ -14,7 +14,7 @@ export const OPTIONS = {
   // E-mail à l'admin à chaque inscription (EmailJS, gratuit). Laisse vide pour désactiver.
   emailjs: { serviceId: "", templateId: "", publicKey: "" },
   // URL du Worker Cloudflare (ex. https://talcoseries-media.xxx.workers.dev), sans / final.
-  b2: { worker: "" },
+  b2: { worker: "https://talco-series.antoineclaudeai.workers.dev" },
   // true seulement si ton projet Firebase est en forfait Blaze (Storage l'exige).
   storageVideos: false
 };

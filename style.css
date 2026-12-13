@@ -78,3 +78,27 @@ label{display:grid;gap:5px;font-size:13px;color:var(--mu)}.chk{display:flex;gap:
  main{padding-bottom:110px}.hero{min-height:280px;border-radius:20px}.poster{width:122px}.toast{bottom:calc(90px + env(safe-area-inset-bottom))}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* --- Style Netflix x Apple --- */
+:root{--bg:#000;--s1:#141416;--s2:#242428;--ac:#e50914;--ln:rgba(255,255,255,.1)}
+body{background:#000}
+.top{background:linear-gradient(#000d,#0000 100%);border:0;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+.brand b{background:none;width:auto;height:auto;border-radius:0;color:#e50914;font-size:30px;font-weight:900;line-height:1}
+main{max-width:1500px}
+.hero{border-radius:20px;min-height:clamp(340px,58vh,600px)}
+.hero::after{background:linear-gradient(to top,#000 3%,#0000 65%),linear-gradient(to right,#000b,#0000 62%)}
+.hero>div{padding:clamp(20px,4vw,52px);max-width:640px}
+.row h2{font-size:20px;font-weight:600;margin:28px 0 10px}
+.poster{width:clamp(120px,15vw,190px)}.cont{width:clamp(220px,26vw,330px)}
+.poster img,.ph,.cont img{border-radius:10px;transition:transform .25s ease}
+@media(hover:hover){.poster:hover img,.cont:hover img{transform:scale(1.05)}}
+.btn.pri{background:#fff;color:#000}.btn.pri:active{opacity:.8}
+.bar i{background:#e50914}
+#intro{position:fixed;inset:0;z-index:999;background:#000;display:grid;place-items:center;transition:opacity .6s ease,visibility .6s}
+#intro svg{width:min(34vw,34vh,190px);filter:drop-shadow(0 0 40px #f003);animation:tIn 1.9s cubic-bezier(.2,.7,.2,1) both}
+#intro.out{opacity:0;visibility:hidden}
+@keyframes tIn{0%{opacity:0;transform:scale(.7)}35%{opacity:1;transform:scale(1)}100%{opacity:1;transform:scale(1.08)}}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.hero,.row{animation:rise .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:.5s}
+main>:nth-child(1){animation-delay:0s}main>:nth-child(2){animation-delay:.12s}main>:nth-child(3){animation-delay:.24s}main>:nth-child(4){animation-delay:.36s}
+body.intro .hero,body.intro .row{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){#intro{display:none}.hero,.row{animation:none}}
